@@ -16,7 +16,8 @@ namespace FinancialChatBot.Servicios
         ExpectingFinancials,
         AnalyzeFinancials,
         HelpImproveFinancials,
-        EnisaReport,
+        ExpectingBusinessPlan,
+        WriteEnisaReport,
         SmallTalk,
         Unknown,
         Error
@@ -31,19 +32,21 @@ namespace FinancialChatBot.Servicios
                     new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", apiKey);
 
                 var messagesList = new List<Message>
-            {
-                new Message{ role = "system", content = "You are an expert in ENISA's loans and finance in general." },
-                new Message{ role = "system", content = "Your goal is to help determine the state of the interaction, which is determined mostly by the user's intent with their message, to give the most accurate and natural response possible." },
-                new Message{ role = "system", content = "The intents from which you have to choose are the following: Exit, PreAnalysisForm, ExpectingForm, ExpectingFinancials, AnalyzeFinancials, SmallTalk, Unknown, HelpImproveFinancials." },
-                new Message{ role = "system", content = "Always respond in a single word, which must be one of the intents provided, and absolutely nothing else." },
-                new Message{ role = "system", content = "Do not repeat states PreAnalysisForm or AnalyzeFinancials if they already happened before." },
-                new Message{ role = "system", content = "PreAnalysisForm happens at the beginning stages of the conversation. If the user asks for help making the petition for their loan, signal to move to PreAnalysisForm." },
-                new Message{ role = "system", content = "If chatbot has already asked for the completed PreAnalysis form, immediatly move to the ExpectingForm state, and exactly the same for ExpectingFinancials.." },
-                new Message{ role = "system", content = "If they say yes, the chatbot will ask for the path to the completed form, and if everything is okay, signal to move to AnalyzeFinancials." },
-                new Message{ role = "system", content = "In AnalyzeFinancials, the chatbot will ask for the path to the Excel file and analyze it. If analysis is successful, signal to move to EnisaReport." },
-                new Message{ role = "system", content = "In AnalyzeFinancials, the chatbot will ask for the path to the Excel file and analyze it. If analysis is NOT successful, signal to move to Exit." },
-                new Message{ role = "user", content = input }
-            };
+                {
+                    new Message{ role = "system", content = "Eres un experto en los préstamos de ENISA y en finanzas en general." },
+                    new Message{ role = "system", content = "Tu objetivo es ayudar a determinar el estado de la interacción, que se define principalmente por la intención del usuario en su mensaje, para dar la respuesta más precisa y natural posible." },
+                    new Message{ role = "system", content = "Los estados entre los que debes elegir son los siguientes: Exit, PreAnalysisForm, ExpectingForm, ExpectingFinancials, AnalyzeFinancials, ExpectingBusinessPlan, WriteEnisaReport,SmallTalk, Unknown, HelpImproveFinancials." },
+                    new Message{ role = "system", content = "Responde siempre con una sola palabra, que debe ser uno de los estados proporcionados, y absolutamente nada más." },
+                    new Message{ role = "system", content = "No repitas los estados PreAnalysisForm o AnalyzeFinancials si ya han ocurrido antes." },
+                    new Message{ role = "system", content = "PreAnalysisForm ocurre en las fases iniciales de la conversación. Si el usuario pide ayuda para preparar la petición de su préstamo, señala el paso a PreAnalysisForm." },
+                    new Message{ role = "system", content = "Si el chatbot ya ha pedido el formulario de Preanálisis completado, pasa inmediatamente al estado ExpectingForm, y lo mismo exactamente para ExpectingFinancials." },
+                    new Message{ role = "system", content = "Si el usuario dice que sí, el chatbot pedirá la ruta al formulario completado y, si todo está correcto, señalará el paso a AnalyzeFinancials." },
+                    new Message{ role = "system", content = "En AnalyzeFinancials, el chatbot pedirá la ruta al archivo Excel y lo analizará. Si el análisis es exitoso y el usuario desea continuar, señalará el paso a ExpectBusinessPlan." },
+                    new Message{ role = "system", content = "En AnalyzeFinancials, el chatbot pedirá la ruta al archivo Excel y lo analizará. Si el análisis NO es exitoso, señalará el paso a HelpImproveFinancials." },
+                    new Message{ role = "system", content = "En ExpectingBusinessPlan, si el path no es correcto, nos quedamos. En caso contrario, pasamos a WriteEnisaReport." },
+                    new Message{ role = "user", content = input }
+                };
+
                 if (pastMessagesList != null && pastMessagesList.Count > 0)
                     messagesList.AddRange(pastMessagesList);
                 string content = await OpenAiClient.SendRequest(apiKey, messagesList);

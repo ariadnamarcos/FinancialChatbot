@@ -3,28 +3,60 @@
   "WorkspaceRootPath": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\servicios\\enisareportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\servicios\\enisareportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\utils\\wordwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\utils\\wordwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\financialchatbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\financialchatbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\utils\\excelreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\utils\\excelreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\servicios\\openaiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\servicios\\openaiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\utils\\businessplanreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\utils\\businessplanreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\servicios\\intentrecognizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\servicios\\intentrecognizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\utils\\memorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\utils\\memorystore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\servicios\\openaiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\servicios\\openaiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\utils\\preanalysisformreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\utils\\preanalysisformreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\utils\\excelreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\utils\\excelreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\financialchatbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\financialchatbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\enisareport\\enisareporttemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\enisareport\\enisareporttemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\utils\\thresholdspreanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\utils\\thresholdspreanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\servicios\\giverating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\servicios\\giverating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\enisareport\\enisasection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\enisareport\\enisasection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -33,14 +65,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\models\\preanalysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\models\\preanalysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\utils\\thresholdspreanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\utils\\thresholdspreanalisis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|c:\\users\\ariad\\source\\repos\\financialchatbot\\financialchatbot\\financialchatbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{7853161D-5D3C-4338-87C7-8CD83F11E206}|FinancialChatBot\\FinancialChatBot.csproj|solutionrelative:financialchatbot\\financialchatbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,17 +74,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "FinancialChatbot.cs",
               "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\FinancialChatbot.cs",
               "RelativeDocumentMoniker": "FinancialChatBot\\FinancialChatbot.cs",
               "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\FinancialChatbot.cs",
               "RelativeToolTip": "FinancialChatBot\\FinancialChatbot.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAAN8AAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-30T16:00:46.575Z",
               "IsPinned": true,
@@ -71,21 +95,155 @@
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "IntentRecognizer.cs",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\IntentRecognizer.cs",
+              "RelativeDocumentMoniker": "FinancialChatBot\\Servicios\\IntentRecognizer.cs",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\IntentRecognizer.cs",
+              "RelativeToolTip": "FinancialChatBot\\Servicios\\IntentRecognizer.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T09:58:03.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WordWriter.cs",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\WordWriter.cs",
+              "RelativeDocumentMoniker": "FinancialChatBot\\Utils\\WordWriter.cs",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\WordWriter.cs",
+              "RelativeToolTip": "FinancialChatBot\\Utils\\WordWriter.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAiwAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:05:49.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BusinessPlanReader.cs",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\BusinessPlanReader.cs",
+              "RelativeDocumentMoniker": "FinancialChatBot\\Utils\\BusinessPlanReader.cs",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\BusinessPlanReader.cs",
+              "RelativeToolTip": "FinancialChatBot\\Utils\\BusinessPlanReader.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:28:07.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnisaReportGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\EnisaReportGenerator.cs",
+              "RelativeDocumentMoniker": "FinancialChatBot\\Servicios\\EnisaReportGenerator.cs",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\EnisaReportGenerator.cs",
+              "RelativeToolTip": "FinancialChatBot\\Servicios\\EnisaReportGenerator.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAADAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T20:32:03.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MemoryStore.cs",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\MemoryStore.cs",
+              "RelativeDocumentMoniker": "FinancialChatBot\\Utils\\MemoryStore.cs",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\MemoryStore.cs",
+              "RelativeToolTip": "FinancialChatBot\\Utils\\MemoryStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:24:03.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OpenAIClient.cs",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\OpenAIClient.cs",
+              "RelativeDocumentMoniker": "FinancialChatBot\\Servicios\\OpenAIClient.cs",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\OpenAIClient.cs",
+              "RelativeToolTip": "FinancialChatBot\\Servicios\\OpenAIClient.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAmwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:12:04.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "PreAnalysisFormReader.cs",
               "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\PreAnalysisFormReader.cs",
               "RelativeDocumentMoniker": "FinancialChatBot\\Utils\\PreAnalysisFormReader.cs",
               "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\PreAnalysisFormReader.cs",
               "RelativeToolTip": "FinancialChatBot\\Utils\\PreAnalysisFormReader.cs",
-              "ViewState": "AgIAAIwAAAAAAAAAAAAYwHoAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAowGwAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-13T10:32:28.028Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
+              "Title": "ExcelReader.cs",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\ExcelReader.cs",
+              "RelativeDocumentMoniker": "FinancialChatBot\\Utils\\ExcelReader.cs",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\ExcelReader.cs",
+              "RelativeToolTip": "FinancialChatBot\\Utils\\ExcelReader.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAgwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T20:37:46.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FinancialChatBot.csproj",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\FinancialChatBot.csproj",
+              "RelativeDocumentMoniker": "FinancialChatBot\\FinancialChatBot.csproj",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\FinancialChatBot.csproj",
+              "RelativeToolTip": "FinancialChatBot\\FinancialChatBot.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-14T17:01:34.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EnisaReportTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\EnisaReport\\EnisaReportTemplate.cs",
+              "RelativeDocumentMoniker": "FinancialChatBot\\EnisaReport\\EnisaReportTemplate.cs",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\EnisaReport\\EnisaReportTemplate.cs",
+              "RelativeToolTip": "FinancialChatBot\\EnisaReport\\EnisaReportTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:47:06.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ThresholdsPreanalisis.cs",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\ThresholdsPreanalisis.cs",
+              "RelativeDocumentMoniker": "FinancialChatBot\\Utils\\ThresholdsPreanalisis.cs",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\ThresholdsPreanalisis.cs",
+              "RelativeToolTip": "FinancialChatBot\\Utils\\ThresholdsPreanalisis.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAO8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:45:20.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "GiveRating.cs",
               "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\GiveRating.cs",
               "RelativeDocumentMoniker": "FinancialChatBot\\Servicios\\GiveRating.cs",
@@ -98,46 +256,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IntentRecognizer.cs",
-              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\IntentRecognizer.cs",
-              "RelativeDocumentMoniker": "FinancialChatBot\\Servicios\\IntentRecognizer.cs",
-              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\IntentRecognizer.cs",
-              "RelativeToolTip": "FinancialChatBot\\Servicios\\IntentRecognizer.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBIAAAATAAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "EnisaSection.cs",
+              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\EnisaReport\\EnisaSection.cs",
+              "RelativeDocumentMoniker": "FinancialChatBot\\EnisaReport\\EnisaSection.cs",
+              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\EnisaReport\\EnisaSection.cs",
+              "RelativeToolTip": "FinancialChatBot\\EnisaReport\\EnisaSection.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T09:58:03.548Z",
+              "WhenOpened": "2025-09-20T21:47:17.038Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "OpenAIClient.cs",
-              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\OpenAIClient.cs",
-              "RelativeDocumentMoniker": "FinancialChatBot\\Servicios\\OpenAIClient.cs",
-              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Servicios\\OpenAIClient.cs",
-              "RelativeToolTip": "FinancialChatBot\\Servicios\\OpenAIClient.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAqwB4AAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T18:12:04.805Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ExcelReader.cs",
-              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\ExcelReader.cs",
-              "RelativeDocumentMoniker": "FinancialChatBot\\Utils\\ExcelReader.cs",
-              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\ExcelReader.cs",
-              "RelativeToolTip": "FinancialChatBot\\Utils\\ExcelReader.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAewB8AAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-06T20:37:46.256Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 14,
               "Title": "Message.cs",
               "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Models\\Message.cs",
               "RelativeDocumentMoniker": "FinancialChatBot\\Models\\Message.cs",
@@ -150,7 +282,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 15,
               "Title": "PreAnalysis.cs",
               "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Models\\PreAnalysis.cs",
               "RelativeDocumentMoniker": "FinancialChatBot\\Models\\PreAnalysis.cs",
@@ -160,34 +292,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-11T16:11:59.384Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ThresholdsPreanalisis.cs",
-              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\ThresholdsPreanalisis.cs",
-              "RelativeDocumentMoniker": "FinancialChatBot\\Utils\\ThresholdsPreanalisis.cs",
-              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\Utils\\ThresholdsPreanalisis.cs",
-              "RelativeToolTip": "FinancialChatBot\\Utils\\ThresholdsPreanalisis.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAO8AAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T15:45:20.2Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "FinancialChatBot.csproj",
-              "DocumentMoniker": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\FinancialChatBot.csproj",
-              "RelativeDocumentMoniker": "FinancialChatBot\\FinancialChatBot.csproj",
-              "ToolTip": "C:\\Users\\ariad\\source\\repos\\FinancialChatBot\\FinancialChatBot\\FinancialChatBot.csproj",
-              "RelativeToolTip": "FinancialChatBot\\FinancialChatBot.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-09-14T17:01:34.944Z"
             }
           ]
         }
