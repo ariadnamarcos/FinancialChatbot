@@ -10,7 +10,7 @@ namespace FinancialChatBot.Servicios
 {
     public static class OpenAiClient
     {
-        public static async Task<string> SendRequest(string apiKey, List<Message> messages, string model = "gpt-5")
+        public static async Task<string> SendRequest(string apiKey, List<Message> messages, string model = "gpt-5-mini")
         {
             using (var client = new HttpClient() { Timeout = TimeSpan.FromMinutes(5) })
             {

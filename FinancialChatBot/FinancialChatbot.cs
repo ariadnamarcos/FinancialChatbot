@@ -12,6 +12,7 @@ using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
 using DocumentFormat.OpenXml.Office2016.Drawing.ChartDrawing;
+using DocumentFormat.OpenXml.Bibliography;
 
 namespace FinancialChatBot
 {
@@ -20,30 +21,23 @@ namespace FinancialChatBot
         protected static string? apiKey = Environment.GetEnvironmentVariable("OPENAI_APIKEY");
         private static Dictionary<State, Func<string, Task<string>>> stateHandlers = new();
         private static string? lastBusinessPlanPath = null;
+        private static Ratios keepRatios = new();
         private static readonly Dictionary<State, State[]> AllowedTransitions = new()
         {
             { State.Unknown, new[] { State.PreAnalysisForm, State.SmallTalk, State.HelpImproveFinancials } },
-            { State.PreAnalysisForm, new[] { State.ExpectingForm } },
+            { State.PreAnalysisForm, new[] { State.ExpectingForm, State.Exit } },
             { State.ExpectingForm, new[] { State.ExpectingFinancials, State.Exit } },
             { State.ExpectingFinancials, new[] { State.AnalyzeFinancials, State.Exit } },
             { State.AnalyzeFinancials, new[] { State.HelpImproveFinancials, State.ExpectingBusinessPlan, State.Exit } },
             { State.ExpectingBusinessPlan, new[] { State.ExpectingBusinessPlan, State.WriteEnisaReport, State.Exit } },
-            { State.WriteEnisaReport, new[] { State.SmallTalk, State.Unknown, State.Exit } },
+            { State.WriteEnisaReport, new[] { State.SmallTalk, State.Unknown, State.Exit, State.ExpectingForecastInputs } },
+            { State.ExpectingForecastInputs, new[] { State.SmallTalk, State.Unknown, State.Exit, State.FinancialForecasts } },
+            { State.FinancialForecasts, new[] { State.SmallTalk, State.Unknown, State.Exit } },
             { State.SmallTalk, new[] { State.SmallTalk, State.Unknown, State.HelpImproveFinancials } },
-            { State.HelpImproveFinancials, new[] { State.ExpectingFinancials, State.SmallTalk, State.Exit } }
+            { State.HelpImproveFinancials, new[] { State.ExpectingFinancials, State.SmallTalk, State.Exit } },
+            { State.ExpectingNextSteps, new[] { State.Exit, State.SmallTalk, State.HelpImproveFinancials } }
         };
-        //public static async Task Main(string[] args)
-        //{
-        //    State state = State.EnisaReport;
-        //    var messagesList = new List<Message>
-        //    {
-        //        new Message { role = "system", content = "Eres un analista financiero y un experto en préstamos ENISA (España)." },
-        //        new Message { role = "system", content = "Tu objetivo es maximizar las posibilidades de que el usuario obtenga la aprobación de su préstamo." },
-        //        new Message { role = "system", content = "No inventarás nada, sino que basarás tus respuestas en la información y documentos que proporcione el usuario." },
-        //        new Message { role = "system", content = "Tu tono debe ser claro y formal." }
-        //    };
-
-        //}
+        public static List<State> NoInputStates = new List<State>(){ State.WriteEnisaReport, State.HelpImproveFinancials, State.FinancialForecasts};
         public static async Task Main(string[] args)
         {
             State state = State.Unknown;
@@ -62,8 +56,17 @@ namespace FinancialChatBot
             string? chatbotResponse = "";
             while (!string.Equals(input, "END", StringComparison.OrdinalIgnoreCase))
             {
-                Console.Write("Tú: ");
-                input = Console.ReadLine();
+                if (!NoInputStates.Contains(state))
+                {
+                    if (state != State.ExpectingForecastInputs || 
+                        (state == State.ExpectingForecastInputs && 
+                        FinancialForecastsGenerator.CurrentQuestionIndex > 0))
+                        {
+                            Console.Write("Tú: ");
+                            input = Console.ReadLine();
+                        }
+                    
+                }
                 if (input == "END") break;
 
                 while (string.IsNullOrWhiteSpace(input))
@@ -72,7 +75,7 @@ namespace FinancialChatBot
                 }
                 if (apiKey == null)
                     throw new ArgumentNullException("apiKey");
-                if (state == State.Unknown || state == State.SmallTalk || state == State.HelpImproveFinancials || state == State.AnalyzeFinancials)
+                if (state == State.Unknown || state == State.SmallTalk  || state == State.AnalyzeFinancials)
                 {
                     var suggestedState = await StateRecognizer.Recognizer(input, apiKey, messagesList);
 
@@ -119,9 +122,10 @@ namespace FinancialChatBot
             client.DefaultRequestHeaders.Authorization =
                     new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", apiKey);
             messagesList.Add(new Message { role = "user", content = input ?? "" });
+
             var requestBody = new
             {
-                model = "gpt-5",
+                model = "gpt-5-mini",
                 messages = messagesList
             };
 
@@ -157,7 +161,7 @@ namespace FinancialChatBot
 
             //calculamos ratios financieros y economicos
             Ratios ratios = ExcelReader.CalculateRatios(calc, 2023, 2024);
-
+            keepRatios = ratios;
             Scores scores = ExcelReader.GetScores(ratios);
 
             double numericScore = GiveRating.AddTotalScore(scores);
@@ -203,14 +207,16 @@ namespace FinancialChatBot
                     double numericScore = GetFinancialScore(input);
                     string finalScore = GiveRating.GetFinalRating(numericScore);
                     bool isAccepted = GiveRating.isAccepted(numericScore);
-
+                    if (!isAccepted)
+                        updateState(State.HelpImproveFinancials);
                     return Task.FromResult(isAccepted
                     ? ($"Enhorabuena, tus estados financieros están en orden y has obtenido una calificación {finalScore}." +
                     Environment.NewLine +
                     "El siguiente paso para conseguir tu préstamo es redactar una memoria explicando tu modelo de negocio y " +
                     "las fortalezas de tu empresa en el mercado, para garantizar que ENISA te considere viable." +
                     "¿Quieres que te ayude con ese siguiente paso? (Sí/No)")
-                    : "Lo siento, tus estados financieros no son adecuados para un préstamo. Podemos revisarlos juntos para ver qué se puede mejorar.");
+                    : "Lo siento, tus estados financieros no son adecuados para un préstamo." +
+                    " Te gustaría que te comente los puntos débiles y posibles mejoras?");
                 }},
                  { State.ExpectingBusinessPlan, (input) => {
                     if (!File.Exists(input))
@@ -220,7 +226,12 @@ namespace FinancialChatBot
                     updateState(State.WriteEnisaReport);
                     return Task.FromResult("He recibido tu Business Plan. Ahora procederé a generar la memoria ENISA.");
                 }},
-                 { State.WriteEnisaReport, async (input) => {
+                 { State.HelpImproveFinancials, _ => {
+                    if (keepRatios.Equals(new Ratios()))
+                         throw new Exception("Can not access ratios.");
+                    return Task.FromResult(FinancialImprover.GetImprovementSuggestions(keepRatios));
+                }},
+                 { State.WriteEnisaReport, async _ => {
                     if (string.IsNullOrWhiteSpace(lastBusinessPlanPath))
                         return "No tengo guardada la ruta al Business Plan. Por favor, vuelve a proporcionarla.";
 
@@ -231,8 +242,46 @@ namespace FinancialChatBot
                         throw new InvalidOperationException("La API Key no puede ser null.");
 
                     await EnisaReportGenerator.GenerateReportAsync(apiKey, lastBusinessPlanPath, path);
+                    return "La Memoria ENISA ha sido generada correctamente en el archivo 'EnisaReport.docx'. " +
+                     "Quieres continuar con las proyecciones economicas de los próximos 3 años?";
+                }},
+                 { State.ExpectingForecastInputs, (input) => {
+                     try
+                     {
+                         if (FinancialForecastsGenerator.CurrentQuestionIndex > 0)
+                         {
+                            FinancialForecastsGenerator.StoreAnswer(input);
+                             if (FinancialForecastsGenerator.isThereNextQuestion())
+                                return Task.FromResult(FinancialForecastsGenerator.GetNextQuestion());
+                             else
+                             {
+                                updateState(State.FinancialForecasts);
+                                 return Task.FromResult("Ok, pasamos a generar las proyecciones");
+                             }
+                         }
+                         else
+                         {
+                             FinancialForecastsGenerator.Reset();
+                             return Task.FromResult(FinancialForecastsGenerator.GetNextQuestion());
+                         }
+                     }
+                     catch (ArgumentException ex)
+                     {
+                        return Task.FromResult(ex.Message);
+                     }
+                     
+                }},
+                 { State.FinancialForecasts, _ => {
+                    var results = FinancialForecastsGenerator.GenerateForecast(FinancialForecastsGenerator.Inputs);
+                    var sb = new StringBuilder();
+                    sb.AppendLine("Aquí tienes una proyección inicial:");
+                    foreach (var r in results)
+                    {
+                        sb.AppendLine($"{r.Year}: Ingresos {r.Revenue:N0}, EBITDA {r.EBITDA:N0}, Beneficio Neto {r.NetIncome:N0}");
+                    }
 
-                    return "La Memoria ENISA ha sido generada correctamente en el archivo 'EnisaReport.docx'.";
+                    updateState(State.ExpectingNextSteps);
+                    return Task.FromResult(sb.ToString());
                 }},
                 { State.AnalyzeFinancials, async (input) => {
                     if(apiKey == null)

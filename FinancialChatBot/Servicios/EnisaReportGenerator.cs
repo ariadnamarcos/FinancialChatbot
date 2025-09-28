@@ -51,6 +51,8 @@ namespace FinancialChatBot.Servicios
                         new Message { role = "system", content = "Eres un analista experto en ENISA." },
                         new Message { role = "user", content = prompt }
                     });
+                    if (sub.GeneratedContent == null)
+                        throw new Exception("Request returned null.");
                     
                     WordWriter.AppendToWord(outputPath, WordWriter.AppendSubtitle(sub.Title));
                     WordWriter.AppendToWord(outputPath, WordWriter.AppendNormalText(sub.GeneratedContent));
