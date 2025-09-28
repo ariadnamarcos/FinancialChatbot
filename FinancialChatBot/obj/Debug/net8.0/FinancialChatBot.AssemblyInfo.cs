@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FinancialChatBot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8706feb1a87d3af0cdf3b816dd40d6c1b3dc4e53")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f9aa1a8b59c0ec90dbd70bdc6360401214c2f22")]
 [assembly: System.Reflection.AssemblyProductAttribute("FinancialChatBot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FinancialChatBot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -31,7 +31,8 @@ namespace FinancialChatBot.Servicios
 
             string outputPath = Path.Combine(pathToNewReport, "EnisaReport.docx");
             if (File.Exists(outputPath))
-                File.Delete(outputPath);
+                return;
+                //File.Delete(outputPath);
 
             foreach (var section in template.Sections)
             {

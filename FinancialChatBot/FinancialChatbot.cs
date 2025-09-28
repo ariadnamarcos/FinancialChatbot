@@ -60,7 +60,7 @@ namespace FinancialChatBot
                 {
                     if (state != State.ExpectingForecastInputs || 
                         (state == State.ExpectingForecastInputs && 
-                        FinancialForecastsGenerator.CurrentQuestionIndex > 0))
+                        FinancialForecastsGenerator.isThereNextQuestion()))
                         {
                             Console.Write("Tú: ");
                             input = Console.ReadLine();
@@ -242,6 +242,7 @@ namespace FinancialChatBot
                         throw new InvalidOperationException("La API Key no puede ser null.");
 
                     await EnisaReportGenerator.GenerateReportAsync(apiKey, lastBusinessPlanPath, path);
+                     updateState(State.ExpectingForecastInputs);
                     return "La Memoria ENISA ha sido generada correctamente en el archivo 'EnisaReport.docx'. " +
                      "Quieres continuar con las proyecciones economicas de los próximos 3 años?";
                 }},
@@ -250,19 +251,26 @@ namespace FinancialChatBot
                      {
                          if (FinancialForecastsGenerator.CurrentQuestionIndex > 0)
                          {
+                             Console.WriteLine(input);
                             FinancialForecastsGenerator.StoreAnswer(input);
                              if (FinancialForecastsGenerator.isThereNextQuestion())
                                 return Task.FromResult(FinancialForecastsGenerator.GetNextQuestion());
                              else
                              {
-                                updateState(State.FinancialForecasts);
+                                 FinancialForecastsGenerator.StoreAnswer(input);
+                                 updateState(State.FinancialForecasts);
                                  return Task.FromResult("Ok, pasamos a generar las proyecciones");
                              }
                          }
                          else
                          {
-                             FinancialForecastsGenerator.Reset();
-                             return Task.FromResult(FinancialForecastsGenerator.GetNextQuestion());
+                              if (FinancialForecastsGenerator.isThereNextQuestion())
+                              {
+                                 Console.WriteLine("Reseting Financial forecasts");
+                                 FinancialForecastsGenerator.Reset();
+                                 return Task.FromResult(FinancialForecastsGenerator.GetNextQuestion());
+                              }
+                              return Task.FromResult("HA HABIDO UN ERROR");
                          }
                      }
                      catch (ArgumentException ex)
